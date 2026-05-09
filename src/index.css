@@ -18,17 +18,17 @@ body {
   color: var(--white);
   margin: 0;
   padding: 0;
-  height: 100vh;
+  height: 100dvh;
 
   display: grid;
   place-items: center;
 }
 
 .container {
-  height: 790px;
-  width: 494px;
-
-  padding: 50px;
+  min-width: 320px;
+  width: 90vw;
+  max-width: 494px;
+  padding: clamp(0.7em, 3vw, 50px);
   border-radius: 15px;
   background-color: var(--grey-800);
 
@@ -60,10 +60,15 @@ h1 {
   font-size: 1.3em;
 }
 
-button {
+a {
+  text-decoration: none;
+}
+
+.button {
   height: 60px;
-  width: 100%;
+  min-width: 250px;
   margin: 0.5em 0;
+  width: min(394px, 100%);
   padding: 15px;
 
   border: none;
@@ -74,13 +79,23 @@ button {
   font-weight: 700;
   font-size: 1.3em;
 
-  text-align: center;
+  display: grid;
+  place-items: center;
 }
 
-button:hover,
-button:focus {
+.button:hover,
+.button:focus {
   outline: none;
   background-color: var(--green);
   color: var(--grey-800);
   cursor: pointer;
+}
+
+@media screen and (min-width: 650px) {
+  body {
+    height: 100vh;
+  }
+  .container {
+    padding: 50px;
+  }
 }

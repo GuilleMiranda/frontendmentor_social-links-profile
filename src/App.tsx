@@ -8,11 +8,24 @@ function App() {
       <p className="location-text">London, United Kingdom</p>
       <p className="user-description">"Front-end developer and avid reader."</p>
 
-      <button>GitHub</button>
-      <button>Frontend Mentor</button>
-      <button>LinkedIn</button>
-      <button>Twitter</button>
-      <button>Instagram</button>
+      <a href="https://github.com/GuilleMiranda" className="button">
+        GitHub
+      </a>
+      <a
+        href="https://www.frontendmentor.io/profile/GuilleMiranda"
+        className="button"
+      >
+        Frontend Mentor
+      </a>
+      <a href="https://www.linkedin.com/in/guillemiranda" className="button">
+        LinkedIn
+      </a>
+      <a href="" className="button">
+        Twitter
+      </a>
+      <a href="" className="button">
+        Instagram
+      </a>
     </div>
   );
 }
